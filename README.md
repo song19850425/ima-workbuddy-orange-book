@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="screenshots/cover.png" alt="IMA + WorkBuddy 橙皮书封面" width="600">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/版本-v1.0.0-orange" alt="Version">
   <img src="https://img.shields.io/badge/状态-持续更新-brightgreen" alt="Status">
   <img src="https://img.shields.io/badge/许可-免费分享-important" alt="License">
