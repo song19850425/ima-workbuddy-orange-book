@@ -1,0 +1,35 @@
+# Git配置文件
+
+# WorkBuddy工作目录
+.workbuddy/
+.codebuddy/
+
+# Python生成脚本
+generate_*.py
+screenshot_mobile.py
+sync_workbuddy_to_ima.py
+stock_*.py
+power_chain_*.py
+
+# 临时文件
+~$*
+generated-images/
+mobile_article.png
+
+# 项目工作文件（非橙皮书相关内容）
+Agent-Reed/
+cities_data.*
+cities_map.html
+marsten-*.html
+xiaohongshu-*.html
+pixel-apple-tools.html
+worldcup-*.html
+jet-engine-tutorial/
+multi_agent_report.html
+*.svg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.geojson
